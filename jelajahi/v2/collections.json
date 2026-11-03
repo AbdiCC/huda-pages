@@ -1,0 +1,2087 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "Local Kemenag snapshot; editorial theme references, not tafsir",
+  "reviewPolicy": "Product publication is an owner decision; scholarly review and corpus validation are recorded independently and must not be inferred from publication.",
+  "collections": [
+    {
+      "id": "cemas-anxiety",
+      "label": "Sedang cemas",
+      "categoryId": "cemas-takut",
+      "aliases": [
+        "Cemas (Anxiety)",
+        "Takut",
+        "Khawatir masa depan",
+        "Overthinking",
+        "Panik",
+        "Gelisah",
+        "Tidak aman",
+        "Takut gagal",
+        "Takut kematian",
+        "Merasa terancam"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "13:28",
+          "relevance": 0.96,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Ingatlah, bahwa hanya dengan mengingat Allah hati akan selalu tenteram."
+        },
+        {
+          "reference": "3:173",
+          "relevance": 0.95,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Cukuplah Allah (menjadi penolong) bagi kami dan Dia sebaik-baik pelindung."
+        },
+        {
+          "reference": "20:46",
+          "relevance": 0.94,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "94:5",
+          "relevance": 0.93,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "94:6",
+          "relevance": 0.92,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:3",
+          "relevance": 0.91,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya."
+        },
+        {
+          "reference": "2:286",
+          "relevance": 0.9,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Allah tidak membebani seseorang, kecuali menurut kesanggupannya."
+        },
+        {
+          "reference": "9:51",
+          "relevance": 0.89,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:60",
+          "relevance": 0.88,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:153",
+          "relevance": 0.87,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:186",
+          "relevance": 0.86,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:159",
+          "relevance": 0.85,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah. Sesungguhnya Allah mencintai orang-orang yang bertawakal."
+        },
+        {
+          "reference": "48:4",
+          "relevance": 0.84,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:62",
+          "relevance": 0.83,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:63",
+          "relevance": 0.82,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:64",
+          "relevance": 0.81,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "64:11",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:45",
+          "relevance": 0.91,
+          "editorialRationale": "Memohon pertolongan dengan sabar dan salat.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:46",
+          "relevance": 0.84,
+          "editorialRationale": "Keyakinan akan pertemuan dengan Tuhan dalam konteks salat dan sabar.",
+          "excerpt": null
+        },
+        {
+          "reference": "8:2",
+          "relevance": 0.86,
+          "editorialRationale": "Zikir, iman dan tawakal dalam gambaran orang beriman.",
+          "excerpt": null
+        },
+        {
+          "reference": "9:129",
+          "relevance": 0.9,
+          "editorialRationale": "Bersandar kepada Allah dalam seruan Rasul.",
+          "excerpt": null
+        },
+        {
+          "reference": "11:123",
+          "relevance": 0.85,
+          "editorialRationale": "Beribadah dan bertawakal kepada Allah.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:36",
+          "relevance": 0.89,
+          "editorialRationale": "Kecukupan perlindungan Allah bagi hamba-Nya dalam konteks ancaman.",
+          "excerpt": null
+        },
+        {
+          "reference": "64:13",
+          "relevance": 0.87,
+          "editorialRationale": "Tawakal orang beriman kepada Allah.",
+          "excerpt": null
+        },
+        {
+          "reference": "73:9",
+          "relevance": 0.84,
+          "editorialRationale": "Menjadikan Tuhan sebagai pelindung.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:205",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "26:62",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "6:17",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:44",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya."
+        },
+        {
+          "reference": "3:160",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:7",
+          "relevance": 0.8,
+          "editorialRationale": "Ketenangan, doa dan tawakal saat takut; konteks kisah dan syarat iman tetap dibaca utuh.",
+          "excerpt": "Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan."
+        },
+        {
+          "reference": "6:82",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedang cemas; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "46:13",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedang cemas; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:23",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedang cemas; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "calm"
+    },
+    {
+      "id": "berharap-pertolongan",
+      "label": "Butuh harapan",
+      "categoryId": "harapan-masa-depan",
+      "aliases": [
+        "Bingung arah hidup",
+        "Menghadapi ujian",
+        "Menunggu hasil",
+        "Memulai sesuatu",
+        "Menghadapi kegagalan",
+        "Butuh keberanian",
+        "Mencari tujuan hidup",
+        "Menghadapi perubahan",
+        "Berharap pertolongan",
+        "Ingin bangkit"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "94:5",
+          "relevance": 0.96,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "94:6",
+          "relevance": 0.95,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:159",
+          "relevance": 0.94,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah. Sesungguhnya Allah mencintai orang-orang yang bertawakal."
+        },
+        {
+          "reference": "13:11",
+          "relevance": 0.93,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:60",
+          "relevance": 0.92,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "53:39",
+          "relevance": 0.91,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:3",
+          "relevance": 0.9,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya."
+        },
+        {
+          "reference": "2:216",
+          "relevance": 0.89,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:69",
+          "relevance": 0.88,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:87",
+          "relevance": 0.87,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:286",
+          "relevance": 0.86,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Allah tidak membebani seseorang, kecuali menurut kesanggupannya."
+        },
+        {
+          "reference": "39:53",
+          "relevance": 0.85,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:186",
+          "relevance": 0.84,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:83",
+          "relevance": 0.83,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:84",
+          "relevance": 0.82,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:87",
+          "relevance": 0.81,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:88",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:4",
+          "relevance": 0.79,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:5",
+          "relevance": 0.78,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "15:56",
+          "relevance": 0.93,
+          "editorialRationale": "Larangan berputus asa dari rahmat dalam kisah Ibrahim.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:4",
+          "relevance": 0.85,
+          "editorialRationale": "Doa Zakaria pada usia lanjut.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:5",
+          "relevance": 0.8,
+          "editorialRationale": "Permohonan Zakaria dengan kekhawatiran tentang penerus.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:6",
+          "relevance": 0.8,
+          "editorialRationale": "Kelanjutan doa Zakaria untuk penerus yang diridai.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:7",
+          "relevance": 0.85,
+          "editorialRationale": "Kabar gembira kepada Zakaria sebagai bagian dari kisah khusus.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:24",
+          "relevance": 0.89,
+          "editorialRationale": "Doa Musa dalam keadaan membutuhkan kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:28",
+          "relevance": 0.88,
+          "editorialRationale": "Hujan dan rahmat setelah manusia berputus asa.",
+          "excerpt": null
+        },
+        {
+          "reference": "30:50",
+          "relevance": 0.85,
+          "editorialRationale": "Mengamati bekas rahmat Allah yang menghidupkan bumi, dalam konteks kebangkitan.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:214",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Ingatlah, sesungguhnya pertolongan Allah itu dekat."
+        },
+        {
+          "reference": "3:160",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "6:17",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:7",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan."
+        },
+        {
+          "reference": "11:88",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Tidak ada kemampuan bagiku (untuk mendatangkan perbaikan) melainkan dengan (pertolongan) Allah. Kepada-Nya aku bertawakal dan kepada-Nya (pula) aku kembali."
+        },
+        {
+          "reference": "40:44",
+          "relevance": 0.8,
+          "editorialRationale": "Harapan melalui rahmat, doa, ikhtiar dan pertolongan; bukan janji hasil dunia tertentu.",
+          "excerpt": "Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya."
+        },
+        {
+          "reference": "7:56",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk butuh harapan; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:107",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk butuh harapan; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:153",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk butuh harapan; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "hope"
+    },
+    {
+      "id": "kesepian",
+      "label": "Sedih dan sendiri",
+      "categoryId": "sedih-kehilangan",
+      "aliases": [
+        "Sedih",
+        "Berduka",
+        "Kesepian",
+        "Patah hati",
+        "Kecewa",
+        "Merasa ditinggalkan",
+        "Rindu",
+        "Putus asa",
+        "Merasa tidak dicintai",
+        "Hampa"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "93:3",
+          "relevance": 0.96,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:4",
+          "relevance": 0.95,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:5",
+          "relevance": 0.94,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:86",
+          "relevance": 0.93,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:156",
+          "relevance": 0.92,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:157",
+          "relevance": 0.91,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:139",
+          "relevance": 0.9,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "13:28",
+          "relevance": 0.89,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": "Ingatlah, bahwa hanya dengan mengingat Allah hati akan selalu tenteram."
+        },
+        {
+          "reference": "2:186",
+          "relevance": 0.88,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "50:16",
+          "relevance": 0.87,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "9:40",
+          "relevance": 0.86,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:83",
+          "relevance": 0.85,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:84",
+          "relevance": 0.84,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:87",
+          "relevance": 0.83,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:88",
+          "relevance": 0.82,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "20:46",
+          "relevance": 0.81,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:83",
+          "relevance": 0.9,
+          "editorialRationale": "Kesabaran Yakub dan harapan Allah mempertemukan keluarganya.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:84",
+          "relevance": 0.86,
+          "editorialRationale": "Kesedihan Yakub atas kehilangan Yusuf.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:85",
+          "relevance": 0.8,
+          "editorialRationale": "Tanggapan keluarga terhadap kesedihan Yakub; dibaca bersama 12:83–87.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:87",
+          "relevance": 0.92,
+          "editorialRationale": "Harapan akan pertolongan Allah dalam pencarian Yusuf.",
+          "excerpt": null
+        },
+        {
+          "reference": "18:10",
+          "relevance": 0.85,
+          "editorialRationale": "Doa para pemuda memohon rahmat dan petunjuk.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:23",
+          "relevance": 0.82,
+          "editorialRationale": "Kesusahan Maryam menjelang persalinan; dibaca bersama kelanjutan kisah.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:24",
+          "relevance": 0.86,
+          "editorialRationale": "Penghiburan kepada Maryam dalam kisah persalinan.",
+          "excerpt": null
+        },
+        {
+          "reference": "19:26",
+          "relevance": 0.83,
+          "editorialRationale": "Kelanjutan pertolongan kepada Maryam; petunjuk khusus dalam kisahnya.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:6",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:8",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:89",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:90",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "26:62",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:44",
+          "relevance": 0.8,
+          "editorialRationale": "Kesedihan dan doa dalam kisah para nabi serta kedekatan Allah; tidak menyamakan konteks penerima wahyu.",
+          "excerpt": "Aku menyerahkan urusanku kepada Allah. Sesungguhnya Allah Maha Melihat hamba-hamba-Nya."
+        },
+        {
+          "reference": "16:127",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedih dan sendiri; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "18:28",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedih dan sendiri; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:214",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedih dan sendiri; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:65",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk sedih dan sendiri; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "solitude"
+    },
+    {
+      "id": "ingin-lebih-sabar",
+      "label": "Lelah dan diuji",
+      "categoryId": "lelah-tertekan",
+      "aliases": [
+        "Lelah mental",
+        "Stres",
+        "Kewalahan",
+        "Burnout",
+        "Tertekan",
+        "Merasa terbebani",
+        "Kehilangan motivasi",
+        "Ingin menyerah",
+        "Bosan",
+        "Merasa tidak mampu",
+        "sabar",
+        "kesabaran",
+        "lelah"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "94:5",
+          "relevance": 0.96,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "94:6",
+          "relevance": 0.95,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:153",
+          "relevance": 0.94,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:155",
+          "relevance": 0.93,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:156",
+          "relevance": 0.92,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:157",
+          "relevance": 0.91,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:286",
+          "relevance": 0.9,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": "Allah tidak membebani seseorang, kecuali menurut kesanggupannya."
+        },
+        {
+          "reference": "21:83",
+          "relevance": 0.89,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:84",
+          "relevance": 0.88,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:69",
+          "relevance": 0.87,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:200",
+          "relevance": 0.86,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:127",
+          "relevance": 0.85,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:128",
+          "relevance": 0.84,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:10",
+          "relevance": 0.83,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": "Sesungguhnya hanya orang-orang yang bersabarlah yang disempurnakan pahalanya tanpa perhitungan."
+        },
+        {
+          "reference": "31:17",
+          "relevance": 0.82,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "11:115",
+          "relevance": 0.81,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "20:130",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:2",
+          "relevance": 0.9,
+          "editorialRationale": "Ujian sebagai bagian dari pengakuan iman.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:3",
+          "relevance": 0.87,
+          "editorialRationale": "Ujian umat terdahulu dalam konteks keteguhan iman.",
+          "excerpt": null
+        },
+        {
+          "reference": "47:31",
+          "relevance": 0.85,
+          "editorialRationale": "Ujian yang menampakkan perjuangan dan kesabaran.",
+          "excerpt": null
+        },
+        {
+          "reference": "76:24",
+          "relevance": 0.88,
+          "editorialRationale": "Perintah bersabar terhadap ketetapan Tuhan.",
+          "excerpt": null
+        },
+        {
+          "reference": "90:4",
+          "relevance": 0.84,
+          "editorialRationale": "Kehidupan manusia yang menghadapi kesukaran.",
+          "excerpt": null
+        },
+        {
+          "reference": "18:28",
+          "relevance": 0.86,
+          "editorialRationale": "Bersabar bersama orang yang berdoa kepada Tuhan.",
+          "excerpt": null
+        },
+        {
+          "reference": "52:48",
+          "relevance": 0.88,
+          "editorialRationale": "Kesabaran Rasul dan tasbih dalam pengawasan Allah.",
+          "excerpt": null
+        },
+        {
+          "reference": "70:5",
+          "relevance": 0.9,
+          "editorialRationale": "Perintah bersabar dengan kesabaran yang baik.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:96",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:250",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:128",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "64:16",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:7",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": "Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan."
+        },
+        {
+          "reference": "6:17",
+          "relevance": 0.8,
+          "editorialRationale": "Kesabaran menghadapi ujian, salat dan ketekunan; bukan ukuran ketahanan atau kualitas iman pembaca.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:186",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk lelah dan diuji; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "74:7",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk lelah dan diuji; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "73:10",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk lelah dan diuji; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "patience"
+    },
+    {
+      "id": "bersyukur",
+      "label": "Ingin bersyukur",
+      "categoryId": "bahagia-syukur",
+      "aliases": [
+        "Bahagia",
+        "Bersyukur",
+        "Damai",
+        "Lega",
+        "Bangga",
+        "Bersemangat",
+        "Optimis",
+        "Merasa dicintai",
+        "Puas",
+        "Kagum"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "14:7",
+          "relevance": 0.96,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "55:13",
+          "relevance": 0.95,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:18",
+          "relevance": 0.94,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "27:19",
+          "relevance": 0.93,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:58",
+          "relevance": 0.92,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:11",
+          "relevance": 0.91,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:152",
+          "relevance": 0.9,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "31:12",
+          "relevance": 0.89,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:191",
+          "relevance": 0.88,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:78",
+          "relevance": 0.87,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:66",
+          "relevance": 0.86,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "34:13",
+          "relevance": 0.85,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "76:3",
+          "relevance": 0.84,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "14:34",
+          "relevance": 0.83,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "46:15",
+          "relevance": 0.82,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:53",
+          "relevance": 0.92,
+          "editorialRationale": "Segala nikmat berasal dari Allah.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:114",
+          "relevance": 0.9,
+          "editorialRationale": "Makan rezeki halal dan baik serta bersyukur.",
+          "excerpt": null
+        },
+        {
+          "reference": "67:23",
+          "relevance": 0.89,
+          "editorialRationale": "Pendengaran, penglihatan dan hati sebagai karunia.",
+          "excerpt": null
+        },
+        {
+          "reference": "23:78",
+          "relevance": 0.88,
+          "editorialRationale": "Ajakan menyadari karunia pendengaran, penglihatan dan hati.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:172",
+          "relevance": 0.91,
+          "editorialRationale": "Syukur atas rezeki yang baik.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:17",
+          "relevance": 0.84,
+          "editorialRationale": "Mencari rezeki, beribadah dan bersyukur kepada Allah.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:7",
+          "relevance": 0.87,
+          "editorialRationale": "Keridaan Allah atas syukur hamba-Nya.",
+          "excerpt": null
+        },
+        {
+          "reference": "54:35",
+          "relevance": 0.79,
+          "editorialRationale": "Balasan syukur dalam konteks penyelamatan keluarga Lut.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:73",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "30:46",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "36:35",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "45:12",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "93:8",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:23",
+          "relevance": 0.8,
+          "editorialRationale": "Syukur atas nikmat dan penggunaan nikmat untuk kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "27:40",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk ingin bersyukur; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "27:15",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk ingin bersyukur; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "35:3",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk ingin bersyukur; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "31:31",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk ingin bersyukur; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "gratitude"
+    },
+    {
+      "id": "ingin-bertaubat",
+      "label": "Kembali dan memohon ampun",
+      "categoryId": "iman-spiritualitas",
+      "aliases": [
+        "Iman melemah",
+        "Jauh dari Allah",
+        "Ingin bertaubat",
+        "Takut dosa",
+        "Sulit khusyuk",
+        "Malas beribadah",
+        "Mencari petunjuk",
+        "Ragu",
+        "Ingin lebih sabar",
+        "Ingin dekat dengan Allah",
+        "Jauh dari agama",
+        "Ingin kembali",
+        "Malu untuk kembali",
+        "Kembali",
+        "Memohon ampun"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Harapan untuk kembali kepada Allah, memohon ampun, bertobat dan memperbaiki diri; kisah serta syarat tobat tetap diperhatikan.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "39:53",
+          "relevance": 1,
+          "editorialRationale": "Harapan bagi yang merasa bersalah; konteks tobat tetap mengikuti tafsir, bukan janji pengampunan tanpa tobat.",
+          "excerpt": "janganlah berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang."
+        },
+        {
+          "reference": "11:90",
+          "relevance": 0.99,
+          "editorialRationale": "Ajakan memohon ampun dan kembali dengan penekanan kasih sayang; tidak memasukkan ancaman ayat sebelumnya.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:110",
+          "relevance": 0.97,
+          "editorialRationale": "Harapan menemukan ampunan setelah kesalahan; ayat utuh mempertahankan permohonan ampun.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:25",
+          "relevance": 0.96,
+          "editorialRationale": "Penerimaan tobat dan pemaafan sebagai pintu masuk emosional.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:186",
+          "relevance": 0.95,
+          "editorialRationale": "Kedekatan dan doa sebagai pintu masuk untuk kembali; perintah iman dan ketaatan tetap tersedia di ayat utuh.",
+          "excerpt": "sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku."
+        },
+        {
+          "reference": "6:54",
+          "relevance": 0.94,
+          "editorialRationale": "Petikan kasih sayang dari ayat yang membahas tobat dan perbaikan diri; bukan jaminan tanpa syarat.",
+          "excerpt": "Tuhanmu telah menetapkan sifat kasih sayang pada diri-Nya"
+        },
+        {
+          "reference": "20:82",
+          "relevance": 0.93,
+          "editorialRationale": "Harapan ampunan dengan tobat, iman, kebajikan dan keteguhan tetap terbaca utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:16",
+          "relevance": 0.92,
+          "editorialRationale": "Doa Nabi Musa setelah menzalimi diri; konteks tokoh tetap disebut agar tidak dilepaskan dari kisah.",
+          "excerpt": null
+        },
+        {
+          "reference": "25:70",
+          "relevance": 0.95,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:135",
+          "relevance": 0.94,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "57:16",
+          "relevance": 0.93,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "66:8",
+          "relevance": 0.9,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:54",
+          "relevance": 0.88,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:136",
+          "relevance": 0.87,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "25:71",
+          "relevance": 0.86,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "11:3",
+          "relevance": 0.85,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:23",
+          "relevance": 0.84,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "21:87",
+          "relevance": 0.83,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:17",
+          "relevance": 0.91,
+          "editorialRationale": "Tobat segera setelah berbuat buruk.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:18",
+          "relevance": 0.86,
+          "editorialRationale": "Batas tobat ketika kematian tiba; melengkapi konteks 4:17.",
+          "excerpt": null
+        },
+        {
+          "reference": "9:104",
+          "relevance": 0.91,
+          "editorialRationale": "Allah menerima tobat dan sedekah hamba-Nya.",
+          "excerpt": null
+        },
+        {
+          "reference": "24:31",
+          "relevance": 0.84,
+          "editorialRationale": "Seruan bertobat bersama ketentuan menjaga kehormatan.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:3",
+          "relevance": 0.9,
+          "editorialRationale": "Ampunan dan penerimaan tobat bersama peringatan hukuman.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:26",
+          "relevance": 0.84,
+          "editorialRationale": "Sambutan terhadap iman dan amal saleh setelah pembahasan tobat.",
+          "excerpt": null
+        },
+        {
+          "reference": "25:68",
+          "relevance": 0.86,
+          "editorialRationale": "Larangan dosa besar sebagai konteks perubahan pada 25:70.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:106",
+          "relevance": 0.8,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "5:39",
+          "relevance": 0.8,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:119",
+          "relevance": 0.8,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "24:10",
+          "relevance": 0.8,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "40:60",
+          "relevance": 0.8,
+          "editorialRationale": "Tobat, permohonan ampun dan perbaikan amal.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:153",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk kembali dan memohon ampun; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "9:102",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk kembali dan memohon ampun; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:37",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk kembali dan memohon ampun; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "forgiveness"
+    },
+    {
+      "id": "sulit-memaafkan",
+      "label": "Marah dan terluka",
+      "categoryId": "marah-terluka",
+      "aliases": [
+        "Marah",
+        "Kesal",
+        "Dendam",
+        "Benci",
+        "Iri hati",
+        "Cemburu",
+        "Tersinggung",
+        "Merasa dizalimi",
+        "Sulit memaafkan",
+        "Frustrasi"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "3:134",
+          "relevance": 0.96,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "41:34",
+          "relevance": 0.95,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:126",
+          "relevance": 0.94,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:135",
+          "relevance": 0.93,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "12:92",
+          "relevance": 0.92,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:199",
+          "relevance": 0.91,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:40",
+          "relevance": 0.9,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "49:12",
+          "relevance": 0.89,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "5:8",
+          "relevance": 0.88,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "20:44",
+          "relevance": 0.87,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "24:22",
+          "relevance": 0.86,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": "Hendaklah mereka memaafkan dan berlapang dada. Apakah kamu tidak suka bahwa Allah mengampunimu? Allah Maha Pengampun lagi Maha Penyayang."
+        },
+        {
+          "reference": "42:43",
+          "relevance": 0.85,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "3:159",
+          "relevance": 0.84,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": "Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah. Sesungguhnya Allah mencintai orang-orang yang bertawakal."
+        },
+        {
+          "reference": "49:10",
+          "relevance": 0.83,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:148",
+          "relevance": 0.82,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "41:35",
+          "relevance": 0.91,
+          "editorialRationale": "Kesabaran dalam membalas keburukan dengan kebaikan.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:37",
+          "relevance": 0.93,
+          "editorialRationale": "Memaafkan ketika marah dalam gambaran orang beriman.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:39",
+          "relevance": 0.87,
+          "editorialRationale": "Membela diri ketika diperlakukan zalim.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:41",
+          "relevance": 0.88,
+          "editorialRationale": "Hak membela diri setelah dizalimi.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:42",
+          "relevance": 0.86,
+          "editorialRationale": "Celaan ditujukan kepada pelaku kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "49:11",
+          "relevance": 0.89,
+          "editorialRationale": "Larangan merendahkan, mencela dan memberi julukan buruk.",
+          "excerpt": null
+        },
+        {
+          "reference": "17:53",
+          "relevance": 0.9,
+          "editorialRationale": "Memilih perkataan yang paling baik untuk mencegah perselisihan.",
+          "excerpt": null
+        },
+        {
+          "reference": "25:63",
+          "relevance": 0.88,
+          "editorialRationale": "Sikap hamba Tuhan ketika disapa orang jahil.",
+          "excerpt": null
+        },
+        {
+          "reference": "45:14",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:200",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "23:96",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:54",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:127",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:10",
+          "relevance": 0.8,
+          "editorialRationale": "Menahan marah, memaafkan dan menegakkan keadilan; tidak mewajibkan bertahan dalam kezaliman.",
+          "excerpt": "Sesungguhnya hanya orang-orang yang bersabarlah yang disempurnakan pahalanya tanpa perhitungan."
+        },
+        {
+          "reference": "4:149",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk marah dan terluka; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:263",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk marah dan terluka; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "64:14",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk marah dan terluka; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "hurt"
+    },
+    {
+      "id": "khawatir-rezeki",
+      "label": "Rezeki",
+      "categoryId": "rezeki-kehidupan",
+      "aliases": [
+        "Takut miskin",
+        "Kesulitan ekonomi",
+        "Khawatir rezeki",
+        "Terbebani utang",
+        "Kehilangan pekerjaan",
+        "Merasa kurang",
+        "Tergoda keserakahan",
+        "Takut kehilangan harta",
+        "Mendapat rezeki",
+        "Menghadapi ketidakadilan"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "65:2",
+          "relevance": 0.96,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": "Siapa yang bertakwa kepada Allah, niscaya Dia akan membukakan jalan keluar baginya"
+        },
+        {
+          "reference": "65:3",
+          "relevance": 0.95,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": "Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya."
+        },
+        {
+          "reference": "29:60",
+          "relevance": 0.94,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "11:6",
+          "relevance": 0.93,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:77",
+          "relevance": 0.92,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:261",
+          "relevance": 0.91,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "14:7",
+          "relevance": 0.9,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:29",
+          "relevance": 0.89,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:172",
+          "relevance": 0.88,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "17:30",
+          "relevance": 0.87,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "34:39",
+          "relevance": 0.86,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "67:15",
+          "relevance": 0.85,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "62:10",
+          "relevance": 0.84,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:27",
+          "relevance": 0.83,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "51:58",
+          "relevance": 0.82,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "20:132",
+          "relevance": 0.81,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:155",
+          "relevance": 0.88,
+          "editorialRationale": "Kekurangan harta sebagai salah satu bentuk ujian.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:280",
+          "relevance": 0.91,
+          "editorialRationale": "Memberi kelonggaran kepada orang yang kesulitan membayar utang.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:282",
+          "relevance": 0.83,
+          "editorialRationale": "Pencatatan utang dan tanggung jawab transaksi.",
+          "excerpt": "Wahai orang-orang yang beriman, apabila kamu berutang piutang untuk waktu yang ditentukan, hendaklah kamu mencatatnya."
+        },
+        {
+          "reference": "17:26",
+          "relevance": 0.88,
+          "editorialRationale": "Hak kerabat dan orang membutuhkan serta larangan pemborosan.",
+          "excerpt": null
+        },
+        {
+          "reference": "17:27",
+          "relevance": 0.84,
+          "editorialRationale": "Peringatan terhadap pemborosan.",
+          "excerpt": null
+        },
+        {
+          "reference": "17:29",
+          "relevance": 0.9,
+          "editorialRationale": "Keseimbangan pengeluaran antara kikir dan berlebihan.",
+          "excerpt": null
+        },
+        {
+          "reference": "25:67",
+          "relevance": 0.92,
+          "editorialRationale": "Sikap pertengahan dalam membelanjakan harta.",
+          "excerpt": null
+        },
+        {
+          "reference": "28:24",
+          "relevance": 0.89,
+          "editorialRationale": "Doa Musa memohon kebaikan dalam keadaan membutuhkan.",
+          "excerpt": null
+        },
+        {
+          "reference": "15:20",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "17:31",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "34:36",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "51:22",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "65:7",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": "Allah tidak membebani kepada seseorang melainkan (sesuai) dengan apa yang dianugerahkan Allah kepadanya. Allah kelak akan menganugerahkan kelapangan setelah kesempitan."
+        },
+        {
+          "reference": "93:8",
+          "relevance": 0.8,
+          "editorialRationale": "Rezeki, tawakal, ikhtiar, infak dan tanggung jawab harta; bukan jaminan kekayaan.",
+          "excerpt": null
+        },
+        {
+          "reference": "30:37",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk rezeki; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "29:62",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk rezeki; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "53:48",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk rezeki; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "42:12",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk rezeki; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "provision"
+    },
+    {
+      "id": "surga",
+      "label": "Surga",
+      "categoryId": "harapan-masa-depan",
+      "aliases": [
+        "Jannah",
+        "Akhirat",
+        "Tempat kekal",
+        "Tanpa kesedihan",
+        "Tanpa lelah"
+      ],
+      "reviewStatus": "pending_scholarly_review",
+      "referenceStatus": "pending_corpus_validation",
+      "editorialRationale": "Kurasi emosional tentang kedamaian, sambutan dan berakhirnya kesedihan serta kelelahan di surga.",
+      "contextRequirement": "read_full_ayah_and_tafsir",
+      "verseMappings": [
+        {
+          "reference": "35:34",
+          "relevance": 1,
+          "editorialRationale": "Ucapan penghuni surga tentang hilangnya kesedihan; satu ayat utuh tanpa menyambung ayat berikutnya.",
+          "excerpt": null
+        },
+        {
+          "reference": "35:35",
+          "relevance": 0.99,
+          "editorialRationale": "Tempat kekal dan berakhirnya lelah sebagai pintu masuk emosional.",
+          "excerpt": null
+        },
+        {
+          "reference": "36:58",
+          "relevance": 0.98,
+          "editorialRationale": "Salam dari Tuhan Yang Maha Penyayang sebagai sambutan yang dirindukan.",
+          "excerpt": null
+        },
+        {
+          "reference": "50:34",
+          "relevance": 0.97,
+          "editorialRationale": "Masuk dengan aman dan damai; tidak memasukkan ancaman di bagian lain.",
+          "excerpt": null
+        },
+        {
+          "reference": "15:48",
+          "relevance": 0.96,
+          "editorialRationale": "Tidak lelah dan tidak dikeluarkan dari surga; konteks surga diperiksa melalui tafsir.",
+          "excerpt": null
+        },
+        {
+          "reference": "6:127",
+          "relevance": 0.95,
+          "editorialRationale": "Tempat damai di sisi Tuhan; hubungan dengan amal kebajikan tetap utuh.",
+          "excerpt": null
+        },
+        {
+          "reference": "39:73",
+          "relevance": 0.94,
+          "editorialRationale": "Petikan sambutan penjaga surga; ujaran salam dipertahankan persis, bukan sapaan editorial kepada pembaca.",
+          "excerpt": "“Salāmun ‘alaikum (semoga keselamatan tercurah kepadamu), berbahagialah kamu. Maka, masuklah ke dalamnya (untuk tinggal) selama-lamanya!”"
+        },
+        {
+          "reference": "19:62",
+          "relevance": 0.93,
+          "editorialRationale": "Ucapan damai dan kebaikan di surga sebagai pintu masuk ketenangan.",
+          "excerpt": null
+        },
+        {
+          "reference": "9:72",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "18:107",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "18:31",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:25",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "52:17",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "14:23",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:42",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "15:46",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "4:57",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "57:12",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "31:8",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "30:15",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "22:23",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "98:8",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "7:43",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "15:45",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "16:31",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "83:22",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "68:34",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "2:82",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "10:9",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        },
+        {
+          "reference": "11:23",
+          "relevance": 0.8,
+          "editorialRationale": "Pilihan editorial untuk surga; teks utuh dan konteks diperiksa dengan Al-Muyassar. Catatan sumber: expansion-2026-11-02.json.",
+          "excerpt": null
+        }
+      ],
+      "publicationStatus": "published",
+      "mood": "hope"
+    }
+  ],
+  "scoringPolicy": {
+    "scale": "0–1",
+    "meaning": "Kedekatan tema editorial untuk pembobotan pilihan acak; bukan skor kesahihan, keutamaan ayat, atau kualitas iman.",
+    "status": "draft_not_calibrated",
+    "existingEntries": "Nilai awal berdasarkan urutan kurasi lama; memerlukan pemeriksaan editorial.",
+    "selection": "relevance / sqrt(rank)",
+    "updatedAt": "2026-10-22"
+  },
+  "locale": "id",
+  "categories": [
+    {
+      "id": "sedih-kehilangan",
+      "label": "Sedih & Kehilangan"
+    },
+    {
+      "id": "cemas-takut",
+      "label": "Cemas & Takut"
+    },
+    {
+      "id": "marah-terluka",
+      "label": "Marah & Terluka"
+    },
+    {
+      "id": "lelah-tertekan",
+      "label": "Lelah & Tertekan"
+    },
+    {
+      "id": "diri-kepercayaan",
+      "label": "Diri & Kepercayaan Diri"
+    },
+    {
+      "id": "bahagia-syukur",
+      "label": "Bahagia & Syukur"
+    },
+    {
+      "id": "cinta-hubungan",
+      "label": "Cinta & Hubungan"
+    },
+    {
+      "id": "iman-spiritualitas",
+      "label": "Iman & Spiritualitas"
+    },
+    {
+      "id": "harapan-masa-depan",
+      "label": "Harapan & Masa Depan"
+    },
+    {
+      "id": "rezeki-kehidupan",
+      "label": "Rezeki & Kehidupan"
+    }
+  ],
+  "sessionSize": 3
+}
