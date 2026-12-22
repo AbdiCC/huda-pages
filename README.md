@@ -29,3 +29,9 @@ Sebelum memakai untuk pengajuan toko, konfirmasi retensi aktual, waktu pemrosesa
 Ubah teks legal di `../huda/src/features/settings/content.ts`, lalu jalankan `node build.cjs` di folder ini. Generator mengambil juga atribusi sebenarnya dari `../huda/src/data/quran/index.ts` dan memeriksa bahwa semua paragraf legal web sama persis dengan aplikasi. Jangan mengubah HTML legal secara terpisah. Informasi hosting GitHub hanya ditambahkan di web karena khusus kunjungan situs. Ketentuan dan sumber/lisensi juga tersedia sebagai halaman terpisah. Tidak ada build yang diperlukan saat hosting. `build.cjs` hanya alat lokal; tidak perlu diunggah. Tidak ada kredensial atau kode aplikasi yang diperlukan dalam repo publik.
 
 Semua aset dilayani lokal; logo berasal dari aset Huda. Situs tidak menambahkan analitik, cookie, atau font eksternal. Pemrosesan koneksi oleh penyedia hosting dijelaskan pada halaman privasi.
+
+## Katalog Jelajahi
+
+Edit `jelajahi/v2/collections.json` di branch `main` repositori AbdiCC/huda-pages. Setelah GitHub Pages selesai menerbitkan, buka kembali tab Jelajahi agar aplikasi mengambil katalog. Pertahankan `schemaVersion: "2.0.0"`, `locale: "id"`, dan ID koleksi yang sudah dipakai tautan. Rujukan berupa `surah:ayat` atau `surah:ayat-akhir`; petikan harus cocok persis dengan snapshot terjemahan aplikasi, atau gunakan `null`. Hanya koleksi dengan `publicationStatus: "published"` tampil. Berkas publik ini hanya boleh berisi materi yang boleh dibagikan.
+
+Aplikasi menyimpan katalog valid terakhir untuk penggunaan offline. Untuk membatalkan perubahan konten, pulihkan versi JSON sebelumnya di GitHub. Berkas dalam aplikasi adalah cadangan untuk instalasi yang belum pernah berhasil mengambil data online.
