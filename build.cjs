@@ -8,6 +8,7 @@ const utilityLicenses = fs.readFileSync('../huda/src/data/utilities/licenses.jso
 const fflateLicense = fs.readFileSync('../huda/src/data/madinah/fflate-license.json', 'utf8');
 const uxLicenses = fs.readFileSync('../huda/src/data/ux-package-licenses.json', 'utf8');
 const source = raw
+ .replace("import { t } from '@/i18n';", () => "const t = (key, ...values) => values.length ? key.replace(/\\{(\\d+)\\}/g, (token, index) => Number(index) < values.length ? String(values[Number(index)] ?? '') : token) : key;")
  .replace("import uxLicenses from '@/data/ux-package-licenses.json';", () => `const uxLicenses = ${uxLicenses};`)
  .replace("import { quranAttribution } from '@/data/quran';", `const quranAttribution = ${attribution};`)
  .replace("import utilityLicenses from '@/data/utilities/licenses.json';", `const utilityLicenses = ${utilityLicenses};`)
